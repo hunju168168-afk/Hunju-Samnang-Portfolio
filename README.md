@@ -3,6 +3,7 @@
 ## About me
 
 My name is Samnang Hunju.
+I am a university student at Cambodia Academy of Digital Technology, majoring in Cyber Security.
 I enjoy listening to histrorical facts, unsolved mystery and ghost stories. During my free time, I like to draw, sketch and do exercises.
 
 ## What I've learned

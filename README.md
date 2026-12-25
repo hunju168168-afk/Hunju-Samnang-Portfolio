@@ -17,7 +17,7 @@ I enjoy listening to histrorical facts, unsolved mystery and ghost stories. Duri
 - GitHub
 - Notebooklm
 - Visual Studio Code 
-- ChatGPT
+- ChatGPT.
 
 ## Contact
 Phone Number: 092 532 111
